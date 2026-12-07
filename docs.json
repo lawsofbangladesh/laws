@@ -1471,8 +1471,7 @@
                   "laws/act-1078",
                   "laws/act-1079",
                   "laws/act-1080",
-                  "laws/act-1081",
-                  "laws/act-1734"
+                  "laws/act-1081"
                 ]
               },
               {
@@ -2084,10 +2083,7 @@
                   "laws/act-1626",
                   "laws/act-1627",
                   "laws/act-1628",
-                  "laws/act-1629",
-                  "laws/act-1741",
-                  "laws/act-1742",
-                  "laws/act-1743"
+                  "laws/act-1629"
                 ]
               },
               {
@@ -2193,18 +2189,7 @@
                   "laws/act-1725",
                   "laws/act-1726",
                   "laws/act-1727",
-                  "laws/act-1728",
-                  "laws/act-1729",
-                  "laws/act-1730",
-                  "laws/act-1731",
-                  "laws/act-1732",
-                  "laws/act-1733",
-                  "laws/act-1735",
-                  "laws/act-1736",
-                  "laws/act-1737",
-                  "laws/act-1738",
-                  "laws/act-1739",
-                  "laws/act-1740"
+                  "laws/act-1728"
                 ]
               }
             ]
@@ -2232,20 +2217,6 @@
                 "icon": "calendar",
                 "pages": [
                   "laws/2026",
-                  "laws/act-1743",
-                  "laws/act-1742",
-                  "laws/act-1741",
-                  "laws/act-1740",
-                  "laws/act-1739",
-                  "laws/act-1738",
-                  "laws/act-1737",
-                  "laws/act-1736",
-                  "laws/act-1735",
-                  "laws/act-1733",
-                  "laws/act-1732",
-                  "laws/act-1731",
-                  "laws/act-1730",
-                  "laws/act-1729",
                   "laws/act-1728",
                   "laws/act-1727",
                   "laws/act-1726",
@@ -2950,7 +2921,6 @@
                 "icon": "calendar",
                 "pages": [
                   "laws/2011",
-                  "laws/act-1734",
                   "laws/act-1081",
                   "laws/act-1080",
                   "laws/act-1079",
