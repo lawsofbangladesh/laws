@@ -25,6 +25,19 @@ Often needed:
 - [বাংলাদেশ শ্রম আইন, ২০০৬ (Labour Act, 2006)](https://laws.sayed.app/laws/act-952)
 - [তথ্য অধিকার আইন, ২০০৯ (Right to Information Act, 2009)](https://laws.sayed.app/laws/act-1011)
 
+## Get the offline app
+
+The free app downloads all the laws once, then works without internet.
+
+| Device | Download |
+|---|---|
+| Windows 10 and 11 | [Microsoft Store](https://apps.microsoft.com/detail/9PN0C9GTFFCK) |
+| Windows installer (`.exe`) | [GitHub releases](https://github.com/lawsofbangladesh/apps/releases/latest), from version 0.2 |
+| Android (`.apk`) | [GitHub releases](https://github.com/lawsofbangladesh/apps/releases/latest), from version 0.2 |
+| Linux (`.deb`, `.rpm`, `.AppImage`) and macOS (`.dmg`) | [GitHub releases](https://github.com/lawsofbangladesh/apps/releases/latest), from version 0.2 |
+| Google Play | Coming soon |
+| F-Droid | Coming soon |
+
 ## Questions
 
 ### Is this an official government website?
