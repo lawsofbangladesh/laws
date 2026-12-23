@@ -39,6 +39,22 @@ The text is taken from the Bangladesh Legal Database of the Ministry of Law. An 
 
 Each law is a plain MDX file in [`laws/`](laws/), named by its number in the official database: `laws/act-11.mdx` is the Penal Code. On the website, add `.md` to a page address to get Markdown, for example [act-11.md](https://laws.sayed.app/laws/act-11.md). An index for AI tools is at [llms.txt](https://laws.sayed.app/llms.txt).
 
+### Can I read the laws offline?
+
+Yes, on Windows, with the free [Laws of Bangladesh app](https://apps.microsoft.com/detail/9PN0C9GTFFCK) from the Microsoft Store.
+
+### Can an AI assistant search these laws?
+
+Yes. The site has a public MCP server at `https://laws.sayed.app/mcp`, with no account needed. In Claude Code:
+
+```sh
+claude mcp add --transport http laws-of-bangladesh https://laws.sayed.app/mcp
+```
+
+### Is there a database I can download?
+
+Yes: [laws.sqlite.gz](https://bdlit.sayed.app/laws.sqlite.gz), a compressed SQLite file with full-text search tables (about 42 MB). It is replaced at the same address when the laws are updated, and its structure may change; see `schema_version` in the `meta` table.
+
 ### How do I report a mistake or a missing law?
 
 [Open an issue](https://github.com/lawsofbangladesh/laws/issues) with the page link and what is wrong. Files in `laws/` are generated from the official site, so an edit made directly to them can be overwritten by the next update. See the [contribution guide](contribute.mdx) for other ways to help.
