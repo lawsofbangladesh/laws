@@ -70,6 +70,10 @@ Yes: [laws.sqlite.gz](https://bdlit.sayed.app/laws.sqlite.gz), a compressed SQLi
 | `list.mdx`, `years.mdx` | Chronological list and list of years |
 | `docs.json` | Website menu and settings |
 
+## Author
+
+Made by Abu Sayed: [sayed.app](https://sayed.app). For help, write to [hello@sayed.app](mailto:hello@sayed.app).
+
 ## License
 
 The repository is licensed under [Apache 2.0](LICENSE).
