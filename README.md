@@ -1,11 +1,57 @@
-# Laws of Bangladesh
+# Laws of Bangladesh (বাংলাদেশের আইন)
 
-This repository contains the complete collection of laws enacted in Bangladesh, organized by volume and year. Each law is documented in MDX format, providing a structured and searchable format for legal texts.
+**Laws of Bangladesh is a free, searchable, unofficial copy of the acts, ordinances and President's orders of Bangladesh, from 1799 to today.** It covers more than 1,680 laws in 58 volumes, in Bangla or English as published on the official [Bangladesh Legal Database](http://bdlaws.minlaw.gov.bd/).
 
-# Contribute
+**Read the laws: [laws.sayed.app](https://laws.sayed.app)**
 
-Please check the [contribution guidelines](contribute.mdx) for details on how to add new laws or update existing ones.
+বাংলাদেশের আইন, অধ্যাদেশ ও রাষ্ট্রপতির আদেশ সহজে পড়া ও খোঁজার একটি উন্মুক্ত, বেসরকারি ওয়েবসাইট। ১৭৯৯ সাল থেকে বর্তমান পর্যন্ত ১,৬৮০টির বেশি আইন এখানে আছে।
 
-# Note
+## Find a law
 
-For any issues or suggestions, feel free to open an issue on the repository or contact the maintainers directly.
+| Browse | Link |
+|---|---|
+| By volume | [laws.sayed.app/laws](https://laws.sayed.app/laws) |
+| By year | [laws.sayed.app/years](https://laws.sayed.app/years) |
+| Full chronological list | [laws.sayed.app/list](https://laws.sayed.app/list) |
+
+Often needed:
+
+- [The Penal Code, 1860](https://laws.sayed.app/laws/act-11)
+- [The Code of Criminal Procedure, 1898](https://laws.sayed.app/laws/act-75)
+- [The Code of Civil Procedure, 1908](https://laws.sayed.app/laws/act-86)
+- [The Evidence Act, 1872](https://laws.sayed.app/laws/act-24)
+- [The Contract Act, 1872](https://laws.sayed.app/laws/act-26)
+- [কোম্পানী আইন, ১৯৯৪ (Companies Act, 1994)](https://laws.sayed.app/laws/act-788)
+- [বাংলাদেশ শ্রম আইন, ২০০৬ (Labour Act, 2006)](https://laws.sayed.app/laws/act-952)
+- [তথ্য অধিকার আইন, ২০০৯ (Right to Information Act, 2009)](https://laws.sayed.app/laws/act-1011)
+
+## Questions
+
+### Is this an official government website?
+
+No. This is an independent project and is not affiliated with the Government of Bangladesh. Every law links to its original page on the [official database](http://bdlaws.minlaw.gov.bd/). Check the official text before relying on it. Nothing here is legal advice.
+
+### Where does the text come from, and how often is it updated?
+
+The text is taken from the Bangladesh Legal Database of the Ministry of Law. An automated job checks it every week and proposes the changes for review before they appear on the site.
+
+### Can I use the text in my own project or with an AI tool?
+
+Each law is a plain MDX file in [`laws/`](laws/), named by its number in the official database: `laws/act-11.mdx` is the Penal Code. On the website, add `.md` to a page address to get Markdown, for example [act-11.md](https://laws.sayed.app/laws/act-11.md). An index for AI tools is at [llms.txt](https://laws.sayed.app/llms.txt).
+
+### How do I report a mistake or a missing law?
+
+[Open an issue](https://github.com/lawsofbangladesh/laws/issues) with the page link and what is wrong. Files in `laws/` are generated from the official site, so an edit made directly to them can be overwritten by the next update. See the [contribution guide](contribute.mdx) for other ways to help.
+
+## What is in this repository
+
+| Path | Content |
+|---|---|
+| `laws/act-*.mdx` | One file per law |
+| `laws/volume-*.mdx`, `laws/<year>.mdx` | Lists by volume and by year |
+| `list.mdx`, `years.mdx` | Chronological list and list of years |
+| `docs.json` | Website menu and settings |
+
+## License
+
+The repository is licensed under [Apache 2.0](LICENSE).
