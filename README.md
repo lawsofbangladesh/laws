@@ -41,7 +41,7 @@ Each law is a plain MDX file in [`laws/`](laws/), named by its number in the off
 
 ### Can I read the laws offline?
 
-Yes, on Windows, with the free [Laws of Bangladesh app](https://apps.microsoft.com/detail/9PN0C9GTFFCK) from the Microsoft Store.
+Yes, with the free [Laws of Bangladesh app](https://laws.sayed.app/app) for Windows, Android, Linux and macOS.
 
 ### Can an AI assistant search these laws?
 
@@ -50,6 +50,8 @@ Yes. The site has a public MCP server at `https://laws.sayed.app/mcp`, with no a
 ```sh
 claude mcp add --transport http laws-of-bangladesh https://laws.sayed.app/mcp
 ```
+
+Steps for other assistants: [laws.sayed.app/connect](https://laws.sayed.app/connect).
 
 ### Is there a database I can download?
 
