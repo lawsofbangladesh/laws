@@ -1,0 +1,62 @@
+---
+title: "Connect an AI assistant (MCP)"
+sidebarTitle: "Connect AI (MCP)"
+description: "Let Claude, ChatGPT, Cursor and other AI assistants search and read the laws of Bangladesh through a free public MCP server."
+icon: "plug"
+---
+
+AI assistants can search and read the laws on this site by themselves, through a public MCP server. It is free and needs no account or key with us.
+
+আপনার এআই সহকারী এই সাইটের আইনগুলো নিজেই খুঁজে পড়তে পারবে। এটি বিনামূল্যে, আমাদের কোনো অ্যাকাউন্ট লাগে না।
+
+```text Address
+https://laws.sayed.app/mcp
+```
+
+## Set it up
+
+<Tabs>
+  <Tab title="Claude">
+    1. Open the connectors page in Claude's settings.
+    2. Choose **Add custom connector**.
+    3. Paste the address above and confirm. No login is needed.
+
+    See [Anthropic's guide](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities) if your screen looks different.
+  </Tab>
+  <Tab title="Claude Code">
+    ```bash
+    claude mcp add --transport http laws-of-bangladesh https://laws.sayed.app/mcp
+    ```
+  </Tab>
+  <Tab title="ChatGPT">
+    Look for custom connectors or MCP servers in the settings, and add the address above without authentication. This may need a paid plan or developer mode, and the menu names change often.
+  </Tab>
+  <Tab title="Cursor, VS Code and others">
+    Add this to the MCP settings file. Key names can differ between apps.
+
+    ```json
+    {
+      "mcpServers": {
+        "laws-of-bangladesh": {
+          "type": "http",
+          "url": "https://laws.sayed.app/mcp"
+        }
+      }
+    }
+    ```
+  </Tab>
+</Tabs>
+
+## Try it
+
+- "Using Laws of Bangladesh, what is the punishment for theft?"
+- "তথ্য অধিকার আইন অনুযায়ী তথ্য পেতে কত দিন লাগে?"
+
+<Warning>
+  AI answers can be wrong. Open the law it links to, and check the official text before relying on it.
+</Warning>
+
+## Other ways to use the text
+
+- Add `.md` to a page address to get plain Markdown, for example [act-11.md](https://laws.sayed.app/laws/act-11.md).
+- Download all laws as a compressed [SQLite database](https://bdlit.sayed.app/laws.sqlite.gz) (about 42 MB).

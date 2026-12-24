@@ -41,7 +41,8 @@
         }
       },
       "perplexity",
-      "claude"
+      "claude",
+      "mcp"
     ]
   },
   "seo": {
@@ -62,6 +63,11 @@
   },
   "navbar": {
     "links": [
+      {
+        "type": "button",
+        "label": "App",
+        "href": "/app"
+      },
       {
         "type": "button",
         "label": "llms.txt",
@@ -109,7 +115,10 @@
             "group": "Intro",
             "icon": "user",
             "pages": [
-              "index"
+              "index",
+              "app",
+              "connect",
+              "privacy"
             ]
           },
           {

@@ -29,14 +29,16 @@ Often needed:
 
 The free app downloads all the laws once, then works without internet.
 
+<a href="https://apps.microsoft.com/detail/9PN0C9GTFFCK"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="180" alt="Get it from Microsoft"></a>
+
 | Device | Download |
 |---|---|
-| Windows 10 and 11 | [Microsoft Store](https://apps.microsoft.com/detail/9PN0C9GTFFCK) |
-| Windows installer (`.exe`) | [GitHub releases](https://github.com/lawsofbangladesh/apps/releases/latest), from version 0.2 |
-| Android (`.apk`) | [GitHub releases](https://github.com/lawsofbangladesh/apps/releases/latest), from version 0.2 |
-| Linux (`.deb`, `.rpm`, `.AppImage`) and macOS (`.dmg`) | [GitHub releases](https://github.com/lawsofbangladesh/apps/releases/latest), from version 0.2 |
-| Google Play | Coming soon |
-| F-Droid | Coming soon |
+| <img src="images/apps/windows.svg" width="18" alt=""> Windows 10 and 11 | [Microsoft Store](https://apps.microsoft.com/detail/9PN0C9GTFFCK), or the [installer (`.exe`)](https://github.com/lawsofbangladesh/apps/releases/latest) |
+| <img src="images/apps/android.svg" width="18" alt=""> Android 7 and later | [APK](https://github.com/lawsofbangladesh/apps/releases/latest) |
+| <img src="images/apps/linux.svg" width="18" alt=""> Linux | [`.deb`, `.rpm` or `.AppImage`](https://github.com/lawsofbangladesh/apps/releases/latest) |
+| <img src="images/apps/apple.svg" width="18" alt=""> macOS | [`.dmg` for Apple Silicon or Intel](https://github.com/lawsofbangladesh/apps/releases/latest) |
+| <img src="images/apps/google-play.svg" width="18" alt=""> Google Play | Coming soon |
+| <img src="images/apps/f-droid.svg" width="18" alt=""> F-Droid | Coming soon |
 
 ## Questions
 
@@ -52,6 +54,24 @@ The text is taken from the Bangladesh Legal Database of the Ministry of Law. An 
 
 Each law is a plain MDX file in [`laws/`](laws/), named by its number in the official database: `laws/act-11.mdx` is the Penal Code. On the website, add `.md` to a page address to get Markdown, for example [act-11.md](https://laws.sayed.app/laws/act-11.md). An index for AI tools is at [llms.txt](https://laws.sayed.app/llms.txt).
 
+### Can I read the laws offline?
+
+Yes, with the free [Laws of Bangladesh app](https://laws.sayed.app/app) for Windows, Android, Linux and macOS.
+
+### Can an AI assistant search these laws?
+
+Yes. The site has a public MCP server at `https://laws.sayed.app/mcp`, with no account needed. In Claude Code:
+
+```sh
+claude mcp add --transport http laws-of-bangladesh https://laws.sayed.app/mcp
+```
+
+Steps for other assistants: [laws.sayed.app/connect](https://laws.sayed.app/connect).
+
+### Is there a database I can download?
+
+Yes: [laws.sqlite.gz](https://bdlit.sayed.app/laws.sqlite.gz), a compressed SQLite file with full-text search tables (about 42 MB). It is replaced at the same address when the laws are updated, and its structure may change; see `schema_version` in the `meta` table.
+
 ### How do I report a mistake or a missing law?
 
 [Open an issue](https://github.com/lawsofbangladesh/laws/issues) with the page link and what is wrong. Files in `laws/` are generated from the official site, so an edit made directly to them can be overwritten by the next update. See the [contribution guide](contribute.mdx) for other ways to help.
@@ -64,6 +84,10 @@ Each law is a plain MDX file in [`laws/`](laws/), named by its number in the off
 | `laws/volume-*.mdx`, `laws/<year>.mdx` | Lists by volume and by year |
 | `list.mdx`, `years.mdx` | Chronological list and list of years |
 | `docs.json` | Website menu and settings |
+
+## Author
+
+Made by Abu Sayed: [sayed.app](https://sayed.app). For help, write to [hello@sayed.app](mailto:hello@sayed.app).
 
 ## License
 
