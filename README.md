@@ -1,5 +1,7 @@
 # Laws of Bangladesh (বাংলাদেশের আইন)
 
+<a href="https://laws.sayed.app"><img src="images/cover.png" alt="Laws of Bangladesh, বাংলাদেশের আইন"></a>
+
 **Laws of Bangladesh is a free, searchable, unofficial copy of the acts, ordinances and President's orders of Bangladesh, from 1799 to today.** It covers more than 1,680 laws in 58 volumes, in Bangla or English as published on the official [Bangladesh Legal Database](http://bdlaws.minlaw.gov.bd/).
 
 **Read the laws: [laws.sayed.app](https://laws.sayed.app)**
