@@ -126,6 +126,7 @@
             "icon": "scale-balanced",
             "pages": [
               "laws/index",
+              "laws/act-957",
               {
                 "group": "Volume 1",
                 "icon": "book",
@@ -2096,7 +2097,8 @@
                   "laws/act-1629",
                   "laws/act-1741",
                   "laws/act-1742",
-                  "laws/act-1743"
+                  "laws/act-1743",
+                  "laws/act-1769"
                 ]
               },
               {
@@ -2213,7 +2215,11 @@
                   "laws/act-1737",
                   "laws/act-1738",
                   "laws/act-1739",
-                  "laws/act-1740"
+                  "laws/act-1740",
+                  "laws/act-1744",
+                  "laws/act-1745",
+                  "laws/act-1746",
+                  "laws/act-1747"
                 ]
               }
             ]
@@ -2241,6 +2247,11 @@
                 "icon": "calendar",
                 "pages": [
                   "laws/2026",
+                  "laws/act-1769",
+                  "laws/act-1747",
+                  "laws/act-1746",
+                  "laws/act-1745",
+                  "laws/act-1744",
                   "laws/act-1743",
                   "laws/act-1742",
                   "laws/act-1741",
@@ -3823,6 +3834,7 @@
                 "icon": "calendar",
                 "pages": [
                   "laws/1972",
+                  "laws/act-957",
                   "laws/act-410",
                   "laws/act-367",
                   "laws/act-1461",
