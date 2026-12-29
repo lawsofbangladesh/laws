@@ -2,7 +2,7 @@
 
 <a href="https://laws.sayed.app"><img src="images/cover.png" alt="Laws of Bangladesh, বাংলাদেশের আইন"></a>
 
-**Laws of Bangladesh is a free, searchable, unofficial copy of the acts, ordinances and President's orders of Bangladesh, from 1799 to today.** It covers more than 1,680 laws in 58 volumes, in Bangla or English as published on the official [Bangladesh Legal Database](http://bdlaws.minlaw.gov.bd/).
+**Laws of Bangladesh is a free, searchable, unofficial copy of the acts, ordinances and President's orders of Bangladesh, from 1799 to today.** It covers more than 1,680 laws in 58 volumes, in Bangla or English as published on the official Bangladesh Legal Database (bdlaws.minlaw.gov.bd) of the [Legislative and Parliamentary Affairs Division](https://legislativediv.gov.bd/).
 
 **Read the laws: [laws.sayed.app](https://laws.sayed.app)**
 
@@ -44,7 +44,7 @@ The free app downloads all the laws once, then works without internet.
 
 ### Is this an official government website?
 
-No. This is an independent project and is not affiliated with the Government of Bangladesh. Every law links to its original page on the [official database](http://bdlaws.minlaw.gov.bd/). Check the official text before relying on it. Nothing here is legal advice.
+No. This is an independent project and is not affiliated with the Government of Bangladesh. Every law links to its original page on the official database (bdlaws.minlaw.gov.bd). Check the official text before relying on it. Nothing here is legal advice.
 
 ### Where does the text come from, and how often is it updated?
 
